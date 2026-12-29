@@ -1,0 +1,9 @@
+[Unit]
+Description=Update local Oracle VM utilization and billing dashboard
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/oci-watch --quiet
+UMask=0077
+NoNewPrivileges=true
+TimeoutStartSec=90
+Nice=10

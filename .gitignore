@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env*
+.oci/
+*.pem
+*.key
+*.sqlite*
+dashboard.html
+billing.json
+shape.json
+status.txt
+matching-rule.txt
+chrome-prompt.txt
+connect-billing.sh
+.ruff_cache/
