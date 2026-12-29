@@ -1,0 +1,4 @@
+interface:
+  display_name: "VM"
+  short_description: "Check Oracle VM usage and billing status"
+  default_prompt: "Use $vm to show my Oracle VM dashboard and current billing status."

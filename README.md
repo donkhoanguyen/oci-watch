@@ -64,3 +64,17 @@ python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python -m unittest discover -s tests
 ```
+
+## Optional Codex skill
+
+On the monitored VM, copy the [vm skill](skills/vm/SKILL.md) to your Codex skills directory. The installer leaves Codex untouched. This example skips the copy if a skill named vm already exists.
+
+```sh
+skills_dir="${CODEX_HOME:-$HOME/.codex}/skills"
+mkdir -p "$skills_dir"
+if [ ! -e "$skills_dir/vm" ]; then
+  cp -R skills/vm "$skills_dir/vm"
+fi
+```
+
+Use `$vm` in a new Codex session to refresh the local snapshot. Ask for a billing refresh to bypass the cache. In T3 Code the skill can display an interactive chart. Other clients can return a short text summary. Run it only in sessions where you are comfortable sharing the local machine statistics and tenancy totals.
